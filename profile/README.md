@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hackerbane.com">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/hero-banner.png" width="100%" alt="Hackerbane — Blockchain, AI, and software security audits. 12 published audit reports, 19 case studies, 40 dedicated chain and language scopes, two independent senior reviewers.">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/hero-banner.png" width="100%" alt="Hackerbane — Blockchain, AI, and software security audits. Manual adversarial review, reproducible exploit proofs, custom fuzzing, Lean formal verification, and verified remediation retests.">
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 
 ## Featured Security Audits & Merged Fixes
 
-Hackerbane audits mission-critical blockchain protocols, smart contracts, compilers, AI agents, inference infrastructure, and systems software. Every engagement pairs **two independent senior engineers** with custom fuzzing, invariant testing, formal verification in [Lean](https://hackerbane.com/aegis), and verified remediation retesting.
+Hackerbane audits mission-critical blockchain protocols, smart contracts, compilers, AI agents, inference infrastructure, robotics platforms, and systems software. Every engagement pairs manual adversarial code review with custom fuzzing, invariant testing, formal verification in [Lean](https://hackerbane.com/aegis), and verified remediation retesting.
 
 <p align="center">
   <a href="https://hackerbane.com/case-studies/nasa-fprime">
@@ -30,34 +30,34 @@ Hackerbane audits mission-critical blockchain protocols, smart contracts, compil
 
 <p align="center">
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-oksolc.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-oksolc.png" width="99%" alt="oksolc Solidity compiler security audit — HACK-AR-2026-OKSOLC, 1 Critical, 15 High, 23 findings solved in Yul lowering and via-IR">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-oksolc.png" width="99%" alt="oksolc Solidity compiler security audit — HACK-AR-2026-OKSOLC differential audit of Yul lowering and via-IR against solc 0.8.36">
   </a>
 </p>
 
 <p align="center">
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-geth-eip-7928.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-geth.png" width="49%" alt="go-ethereum EIP-7928 block-level access lists security audit — HACK-AR-2026-GETH-EIP-7928, 2 High findings">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-geth.png" width="49%" alt="go-ethereum EIP-7928 block-level access lists security audit — HACK-AR-2026-GETH-EIP-7928">
   </a>
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-reth-eip-7928.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-reth.png" width="49%" alt="Paradigm reth Rust Ethereum client EIP-7928 security audit — HACK-AR-2026-RETH-EIP-7928, 1 High and 1 Medium">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-reth.png" width="49%" alt="Paradigm reth Rust Ethereum client EIP-7928 security audit — HACK-AR-2026-RETH-EIP-7928">
   </a>
 </p>
 
 <p align="center">
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-bip460-cisa.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-bitcoin.png" width="49%" alt="Bitcoin Core BIP 460 CISA signature aggregation security audit — HACK-AR-2026-BIP460-CISA, 1 High and 4 Medium">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-bitcoin.png" width="49%" alt="Bitcoin Core BIP 460 CISA signature aggregation security audit — HACK-AR-2026-BIP460-CISA">
   </a>
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-zerodev-bastion.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-zerodev.png" width="49%" alt="ZeroDev Bastion EIP-7702 session wallet security audit — HACK-AR-2026-ZERODEV-BASTION, 2 High and 1 Medium">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-zerodev.png" width="49%" alt="ZeroDev Bastion EIP-7702 session wallet security audit — HACK-AR-2026-ZERODEV-BASTION">
   </a>
 </p>
 
 <p align="center">
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-forevermoney-bridge.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-forevermoney.png" width="49%" alt="ForeverMoney cross-chain Chainlink CCIP bridge security audit — HACK-AR-2026-FOREVERMONEY-BRIDGE, 19 findings verified solved">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-forevermoney.png" width="49%" alt="ForeverMoney cross-chain Chainlink CCIP bridge security audit — HACK-AR-2026-FOREVERMONEY-BRIDGE with verified remediation retest">
   </a>
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-pons-family.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-pons.png" width="49%" alt="Pons Family V1 and V2 token launchpad smart contract audit — HACK-AR-2026-PONS-FAMILY, 2 High and 10 Medium">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-pons.png" width="49%" alt="Pons Family V1 and V2 token launchpad smart contract audit — HACK-AR-2026-PONS-FAMILY">
   </a>
 </p>
 
@@ -101,14 +101,18 @@ Hackerbane audits mission-critical blockchain protocols, smart contracts, compil
 
 <p align="center">
   <a href="https://hackerbane.com/reports/hackerbane-HACK-AR-2026-shipfox.html">
-    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-shipfox.png" width="49%" alt="Shipfox AI agent and webhook security audit — HACK-AR-2026-SHIPFOX, 1 Critical and 2 High fixed">
+    <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-shipfox.png" width="49%" alt="Shipfox AI agent and webhook security audit — HACK-AR-2026-SHIPFOX with verified fixes">
   </a>
   <a href="https://hackerbane.com/case-studies/unicity-aos-channel-and-shell">
     <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-unicity.png" width="49%" alt="Unicity AOS symlink TOCTOU and shell policy guard fixes — unicity-aos/aos-ce PRs #255 and #256 merged">
   </a>
 </p>
 
-### Automotive, Enterprise & Runtime Isolation
+### Robotics, Automotive & Enterprise Systems
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hackerbane-audits/.github/main/assets/card-boston-dynamics.png" width="99%" alt="Boston Dynamics Spot SDK v5.3 — credited security disclosure">
+</p>
 
 <p align="center">
   <a href="https://hackerbane.com/case-studies/mercedes-benz-odxtools">
@@ -125,7 +129,7 @@ Hackerbane audits mission-critical blockchain protocols, smart contracts, compil
   </a>
 </p>
 
-> Browse all 12 downloadable PDF &amp; HTML editions plus technical Markdown summaries in **[hackerbane-audits/public-reports](https://github.com/hackerbane-audits/public-reports)**.
+> Browse downloadable PDF &amp; HTML editions plus technical Markdown summaries in **[hackerbane-audits/public-reports](https://github.com/hackerbane-audits/public-reports)**.
 
 ---
 
@@ -146,7 +150,7 @@ Hackerbane audits mission-critical blockchain protocols, smart contracts, compil
 | Engagement Tier | Typical Timeline | Starting Scope | Included Deliverables |
 |---|---|---|---|
 | **[Focused PR / Diff Review](https://hackerbane.com/request?from=github-org)** | 3–5 days | From `$5,000` | Targeted review of a release diff, new contract, MCP server, or hotfix with PoCs and fix verification |
-| **[Standard Security Audit](https://hackerbane.com/smart-contract-audit)** | 1–3 weeks | From `$18,000` | Dual-reviewer manual audit, custom fuzz &amp; invariant harnesses, severity report, and remediation retest |
+| **[Standard Security Audit](https://hackerbane.com/smart-contract-audit)** | 1–3 weeks | From `$18,000` | Manual adversarial audit, custom fuzz &amp; invariant harnesses, severity report, and remediation retest |
 | **[Full-System &amp; Formal Verification](https://hackerbane.com/aegis)** | 3–6 weeks | Fixed quote after scope | Protocol + off-chain/AI boundary review, [Lean formal proofs](https://hackerbane.com/aegis), and [continuous review](https://hackerbane.com/continuous-review) options |
 
 ---

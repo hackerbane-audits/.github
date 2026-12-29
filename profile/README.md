@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://hackerbane.com"><strong>Website</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/hackerbane-audits/public-reports"><strong>Public Reports (GitHub)</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/hackerbane-audits/mcp-audit-check"><strong>mcp-audit-check</strong></a> &nbsp;·&nbsp;
   <a href="https://hackerbane.com/reports"><strong>Web Reports Archive</strong></a> &nbsp;·&nbsp;
   <a href="https://hackerbane.com/case-studies"><strong>Case Studies</strong></a> &nbsp;·&nbsp;
   <a href="https://hackerbane.com/method"><strong>Methodology</strong></a> &nbsp;·&nbsp;
